@@ -1,0 +1,165 @@
+-> Kotlin road map
+
+. Dil yapısı
+. ileri Kotlin
+. koleksiyonlar
+
+-> Android temelleri
+ . Activity
+ . fragment
+ . service
+ . BroadcastReceviver
+ . contentprovider
+
+ -> Lyfecycle
+  . Activity lifecycle
+  .fragment lifecycle
+  .configuration changes 
+  . onCreate onStart onResume onPause onStop onDestroy
+
+  -> ui geliştirme
+  . composable 
+  . state management( remember mutableState)
+  . lazycolumn, lazyrow
+  . navigation compose
+  . side effects (launchedEffect, SideEffecty)
+  . recomposition mantıgı
+
+  -> mvvm(şart)
+   . viewmodel
+   . liveData / Stateflow
+   . single source of truth
+
+-> Clean architecture()
+ . data / domain / ui katmanı
+ . useCase
+ . repository pattern
+
+ -> Asenkron Programlama
+  . coroutines
+    suspend
+    launch, async
+    dispatcher(main io default)
+    coroutinescope
+    structured councurency
+
+  . Flow
+    state Flow
+    shared Flow
+    collect
+    cold vs hot Flow
+
+-> Veri Yönetimi
+
+    .Local
+    SharedPreferences / DataStore
+    Room Database
+    Sql Temel mantıgı
+
+
+    .Remote
+        rest api  
+        retrofit
+        okHttp
+        json parsing(moshi / gson)
+
+
+-> jetpack kütüphanesi
+  . viewmodel
+  . liveData
+  . navigation
+  . room
+  . workmanager
+  . data store
+  . pagging3
+
+
+-> dependency injection
+  . hilt 
+  . dagger
+  . Koin
+
+-> test yazma
+    .unit test
+    viewmodel test
+    ui test
+    mocking
+
+->performans & debug
+. memory leaks
+. leeak canary
+. profiller 
+. anr & crash analizi
+. logcat kullanımı
+
+-> yayınlama & gerçek dünya
+  . play store süreci
+  . proguard / R8
+  . versioning
+  . ci cd github actions
+  . prebase  - crashlytics, analytics
+
+
+-> kodun okunabilir yazılamsı
+-> solid prensiblenini biliyorsan
+-> refactor yapabiliyorsan
+-> best practicleri takip ediyorsan
+-> git kullanıyorsan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
